@@ -1,0 +1,1 @@
+​Users make requests through the UI layer, which interacts only with the BLL. The BLL, in turn, can call the DAL for data access requests
